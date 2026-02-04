@@ -10,6 +10,7 @@ import Testimonials from './sections/Testimonials.jsx';
 import SocialMedia from "./sections/SocialMedia.jsx";
 import Clients from './sections/Clients.jsx';
 import Footer from './sections/Footer.jsx';
+import FloatingButton from "./components/FloatingButton.jsx";
 
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
       <Testimonials />
       <SocialMedia />
       <Clients />
+      <FloatingButton />
       <Footer />
     </>
   );
